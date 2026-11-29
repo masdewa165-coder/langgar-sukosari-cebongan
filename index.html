@@ -20,7 +20,7 @@
     </a>
     <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <nav class="nav" aria-label="Navigasi utama">
-      <a href="#tentang">Tentang</a><a href="#program">Program</a><a href="#sejarah">Sejarah</a><a href="#takmir">Takmir</a>
+      <a href="#jadwal-sholat">Jadwal Sholat</a><a href="#tentang">Tentang</a><a href="#program">Program</a><a href="#sejarah">Sejarah</a><a href="#takmir">Takmir</a>
       <a class="nav-cta" href="#kontak">Sapa Takmir <span>↗</span></a>
     </nav>
   </header>
@@ -64,6 +64,37 @@
         </div>
       </div>
       <div class="hero-bottom"><span>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</span><span class="scroll-cue">SCROLL UNTUK MENJELAJAH <b>↓</b></span></div>
+    </section>
+
+    <section class="prayer-section" id="jadwal-sholat" aria-labelledby="prayer-title">
+      <div class="prayer-wrap">
+        <div class="prayer-intro">
+          <div class="section-kicker">WAKTU IBADAH HARI INI</div>
+          <h2 id="prayer-title">Jaga waktu,<br><span>tenangkan hati.</span></h2>
+          <p>Pengingat waktu sholat untuk kita dan keluarga di sekitar Langgar Sukosari.</p>
+          <div class="prayer-date-card">
+            <span class="date-label">HARI INI DI SALATIGA</span>
+            <strong id="current-date">Memuat tanggal…</strong>
+            <span id="hijri-date" class="hijri-date"></span>
+            <div class="live-clock"><span class="clock-dot"></span><time id="current-time">--:--:-- WIB</time></div>
+          </div>
+        </div>
+        <div class="prayer-panel">
+          <div class="prayer-panel-head">
+            <div><span class="date-label">JADWAL SHOLAT</span><strong>Salatiga, Jawa Tengah</strong></div>
+            <span class="today-badge"><span></span> HARI INI</span>
+          </div>
+          <div class="prayer-times" id="prayer-times" aria-live="polite" aria-busy="true">
+            <div class="prayer-time-row" data-prayer="Fajr"><span class="prayer-symbol">☼</span><span class="prayer-name">Subuh</span><time>--:--</time></div>
+            <div class="prayer-time-row" data-prayer="Dhuhr"><span class="prayer-symbol">☀</span><span class="prayer-name">Dzuhur</span><time>--:--</time></div>
+            <div class="prayer-time-row" data-prayer="Asr"><span class="prayer-symbol">◒</span><span class="prayer-name">Ashar</span><time>--:--</time></div>
+            <div class="prayer-time-row" data-prayer="Maghrib"><span class="prayer-symbol">◐</span><span class="prayer-name">Maghrib</span><time>--:--</time></div>
+            <div class="prayer-time-row" data-prayer="Isha"><span class="prayer-symbol">☾</span><span class="prayer-name">Isya</span><time>--:--</time></div>
+          </div>
+          <div class="prayer-panel-foot"><span id="prayer-status" role="status">Memuat jadwal sholat…</span><span>Waktu Indonesia Barat (WIB)</span></div>
+          <p class="prayer-note">Jadwal sebagai panduan; ikuti pengumuman waktu sholat dari takmir.</p>
+        </div>
+      </div>
     </section>
 
     <section class="intro section" id="tentang">

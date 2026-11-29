@@ -26,4 +26,4 @@ Atau cukup buka `index.html` langsung di browser.
 - Pastikan nama pengurus sudah sesuai.
 - Tambahkan nomor WhatsApp takmir jika ingin tombol kontak langsung.
 - Tambahkan foto asli langgar hanya jika sudah tersedia dan disetujui.
-- Jadwal sholat / jadwal rutin tidak dicantumkan karena belum ada jadwal detail dalam brief.
+- Tanggal dan jadwal sholat Salatiga diperbarui otomatis dan memerlukan koneksi internet; cocokkan jadwal dengan pengumuman resmi takmir.

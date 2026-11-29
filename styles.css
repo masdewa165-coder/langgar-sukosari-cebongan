@@ -2,3 +2,39 @@
 @media(max-width:1000px){.hero-inner{grid-template-columns:1fr  .8fr}.hero-art{transform:scale(.88)}.program-grid{grid-template-columns:repeat(2,1fr)}.program-card{min-height:280px}.section{padding-top:80px;padding-bottom:80px}.nav{gap:18px}.nav-cta{padding:12px 14px}}
 @media(max-width:720px){.topline{font-size:8px;padding:0 5%}.topline-right{display:none}.site-header{height:72px;padding:0 5%}.brand-mark{width:42px;height:42px}.brand-copy strong{font-size:11px}.brand-copy small{font-size:8px}.menu-toggle{display:flex;width:42px;height:42px;border:1px solid #e4dccb;background:transparent;flex-direction:column;align-items:center;justify-content:center;gap:5px}.menu-toggle span{width:18px;height:1px;background:var(--green)}.nav{display:none;position:absolute;top:72px;left:0;right:0;background:#fffdf8;padding:20px 5% 25px;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid #e4dccb;box-shadow:0 12px 24px #102b1c12}.nav.open{display:flex}.nav>a{padding:14px 0;border-bottom:1px solid #eee7d8}.nav .nav-cta{margin-top:12px;text-align:center;padding:14px}.hero{padding:45px 6% 0;min-height:0}.hero-inner{display:flex;flex-direction:column;align-items:stretch;min-height:0}.hero-copy{padding:15px 0 0}.hero h1{font-size:clamp(42px,11vw,62px);margin:22px 0 17px}.hero-lead{font-size:15px}.hero-desc{font-size:12px}.hero-art{height:330px;transform:none;margin-top:0}.art-arch{width:270px}.orbit-one{width:290px;height:290px}.orbit-two{width:330px;height:220px}.art-caption{bottom:3px;font-size:8px}.art-side-label{right:0}.hero-note{margin-top:28px}.hero-bottom{height:56px;font-size:8px}.hero-bottom>span:first-child{font-size:12px}.section{padding:68px 6%}.intro-grid{grid-template-columns:1fr;gap:22px;margin-top:25px}.intro h2,.section-head h2,.history-heading h2,.takmir-head h2{font-size:36px}.values-strip{margin-top:42px;grid-template-columns:repeat(2,1fr)}.values-strip>div{padding:17px 12px;border-bottom:1px solid #e5dece}.values-strip>div:nth-child(2){border-right:0}.values-strip>div:nth-child(3){padding-left:0}.values-strip>div:nth-child(3),.values-strip>div:nth-child(4){border-bottom:0}.values-strip span{font-size:17px}.section-head{display:block}.section-head>p{margin-top:20px}.program-grid{grid-template-columns:1fr;gap:12px;margin-top:32px}.program-card{min-height:0;padding:23px}.program-card p{max-width:420px}.history-section{display:block}.timeline{margin:36px 0 0 12px;padding-left:22px}.timeline-item{grid-template-columns:58px 1fr;gap:12px;padding-bottom:26px}.timeline-year{font-size:22px}.timeline-dot{left:-28px}.timeline-content h3{font-size:16px}.takmir-head{display:block}.period{text-align:left;margin-top:22px}.takmir-board{grid-template-columns:1fr;margin-top:30px}.advisor,.leader,.officer{padding:23px}.officers{grid-column:auto;grid-template-columns:1fr}.leader h3{font-size:30px}.contact-section{padding:75px 6%}.contact-inner h2{font-size:40px}.contact-address{margin-top:38px}.footer{padding:22px 6%;gap:12px;flex-wrap:wrap}.footer>span{order:3;width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+:focus-visible{outline:3px solid #d7b15c;outline-offset:4px}
+.site-header{background:rgba(255,253,248,.96);box-shadow:0 6px 24px rgba(8,38,25,.04);backdrop-filter:blur(12px)}
+.nav-cta{transition:background .2s,transform .2s,box-shadow .2s}
+.nav-cta:hover{background:#0b4932;box-shadow:0 8px 18px rgba(6,45,32,.16);transform:translateY(-2px)}
+.prayer-section{padding:82px 7%;background:#f1eee4;border-top:1px solid #e8e1d3;border-bottom:1px solid #e8e1d3}
+.prayer-wrap{max-width:1250px;margin:0 auto;display:grid;grid-template-columns:.8fr 1.2fr;gap:8%;align-items:center}
+.prayer-intro .section-kicker{color:#a8873e}
+.prayer-intro h2{font-family:var(--serif);font-size:clamp(34px,4vw,48px);line-height:1.16;letter-spacing:-.03em;color:var(--green);margin:20px 0 15px}
+.prayer-intro h2 span{color:#a8873e}
+.prayer-intro>p{max-width:370px;font-size:13px;line-height:1.8;color:#6c776d;margin-bottom:26px}
+.prayer-date-card{border-left:2px solid var(--gold);padding:3px 0 3px 16px;display:grid;gap:7px}
+.date-label{font-size:9px;letter-spacing:.16em;color:#a8873e;font-weight:700}
+.prayer-date-card>strong{font-family:var(--serif);font-size:18px;color:var(--green);font-weight:600}
+.hijri-date{font-size:11px;color:#798277}
+.live-clock{display:flex;align-items:center;gap:8px;margin-top:8px;color:var(--green);font-size:13px;font-weight:700;letter-spacing:.04em}
+.clock-dot,.today-badge>span{width:7px;height:7px;border-radius:50%;background:#58a978;box-shadow:0 0 0 4px rgba(88,169,120,.12)}
+.prayer-panel{background:#fffdf8;border:1px solid #e5dece;box-shadow:0 20px 55px rgba(20,41,31,.08);padding:25px 30px 19px}
+.prayer-panel-head{display:flex;align-items:center;justify-content:space-between;padding-bottom:18px;border-bottom:1px solid #eee8dc}
+.prayer-panel-head>div{display:grid;gap:6px}
+.prayer-panel-head strong{font-family:var(--serif);font-size:18px;color:var(--green)}
+.today-badge{display:flex;align-items:center;gap:8px;color:#6f7c70;font-size:8px;letter-spacing:.14em;font-weight:700}
+.today-badge>span{width:6px;height:6px}
+.prayer-times{display:grid}
+.prayer-time-row{display:grid;grid-template-columns:34px 1fr auto;align-items:center;gap:10px;padding:12px 10px;border-bottom:1px solid #f0ece3;color:#526055;transition:background .2s,color .2s}
+.prayer-time-row:last-child{border-bottom:0}
+.prayer-symbol{color:#ad8d48;font-size:17px;text-align:center}
+.prayer-name{font-size:12px;font-weight:600}
+.prayer-time-row time{font-size:13px;font-variant-numeric:tabular-nums;font-weight:700;color:var(--green)}
+.prayer-time-row.is-next{background:#f4f1e7;color:var(--green)}
+.prayer-time-row.is-next .prayer-name:after{content:"BERIKUTNYA";display:inline-block;margin-left:10px;color:#a8873e;font-size:8px;letter-spacing:.1em;vertical-align:1px}
+.prayer-panel-foot{padding-top:13px;border-top:1px solid #eee8dc;display:flex;justify-content:space-between;gap:12px;color:#8a9288;font-size:9px}
+.prayer-panel-foot #prayer-status{color:#647568;font-weight:600}
+.prayer-note{font-size:9px;line-height:1.6;color:#989b90;margin:11px 0 0}
+@media(max-width:1000px){.prayer-wrap{gap:5%}.prayer-section{padding-left:6%;padding-right:6%}.prayer-panel{padding:22px}}
+@media(max-width:720px){.prayer-section{padding:60px 6%}.prayer-wrap{grid-template-columns:1fr;gap:30px}.prayer-intro h2{font-size:36px}.prayer-intro>p{margin-bottom:20px}.prayer-panel{padding:20px 18px}.prayer-panel-head strong{font-size:16px}.prayer-panel-foot{font-size:8px}.prayer-time-row{padding:11px 5px}}
